@@ -1,34 +1,7 @@
-<div align="center">
 
-<img src="header.svg" width="100%" alt="Sandi Maftu, web developer (backend and frontend) from Pemalang, Central Java" />
 
-<br/>
+   
 
-Aspiring web developer turning ideas into clean, working web apps.
-
-![Profile views](https://komarev.com/ghpvc/?username=sandimaftuh08&label=Profile%20views&color=8a6f3a&style=flat-square)
-![Followers](https://img.shields.io/github/followers/sandimaftuh08?label=Followers&style=flat-square&color=8a6f3a&labelColor=10163a)
-
-<h3>✤&nbsp;&nbsp; About &nbsp;&nbsp;✤</h3>
-
-</div>
-
-```php
-<?php
-
-final class SandiMaftu extends WebDeveloper
-{
-    public string $basedIn  = 'Pemalang, Central Java, Indonesia';
-    public array  $building = ['PHP', 'modern web technologies'];
-    public array  $learning = ['clean code', 'database design', 'best practices'];
-    public array  $openTo   = ['collaboration', 'internships', 'freelance'];
-
-    public function motto(): string
-    {
-        return 'Always learning, always building.';
-    }
-}
-```
 
 <div align="center">
 
